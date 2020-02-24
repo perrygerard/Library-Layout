@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="9px" height="16px" viewBox="0 0 9 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53 (72520) - https://sketchapp.com -->
+    <title>Mask</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M10.3431458,7.34314575 L10.3431458,15.6491538 C10.3431458,16.2136871 9.8954305,16.6568542 9.34314575,16.6568542 C8.78701057,16.6568542 8.34314575,16.2073409 8.34314575,15.6528381 L8.34314575,7.34314575 L8.34314575,6.34314575 C8.34314575,5.78701057 8.7926591,5.34314575 9.34716191,5.34314575 L18.6528381,5.34314575 C19.199331,5.34314575 19.6568542,5.790861 19.6568542,6.34314575 C19.6568542,6.89928093 19.2056914,7.34314575 18.6491538,7.34314575 L10.3431458,7.34314575 Z" id="path-1"></path>
+    </defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Icon/Arrow-Small" transform="translate(-6.000000, -3.000000)">
+            <mask id="mask-2" fill="white">
+                <use xlink:href="#path-1"></use>
+            </mask>
+            <use id="Mask" fill="#2C2F38" fill-rule="nonzero" transform="translate(14.000000, 11.000000) rotate(-45.000000) translate(-14.000000, -11.000000) " xlink:href="#path-1"></use>
+        </g>
+    </g>
+</svg>

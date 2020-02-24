@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="9px" height="6px" viewBox="0 0 9 6" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53 (72520) - https://sketchapp.com -->
+    <title>Icon</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M8.05063541,8.71631579 C7.66478417,8.3207055 7.03841806,8.32150283 6.66015263,8.70933544 L6.69183731,8.67684938 C6.30974612,9.06860453 6.30930322,9.70331103 6.703125,10.1070934 L9.796875,13.2790914 C10.1852002,13.6772382 10.8093032,13.6828738 11.203125,13.2790914 L14.296875,10.1070934 C14.6852002,9.70894661 14.6864281,9.064682 14.3081627,8.67684938 L14.3398474,8.70933544 C13.9577562,8.3175803 13.3346579,8.32127754 12.9493646,8.71631579 L10.5,11.2276303 L8.05063541,8.71631579 Z" id="path-1"></path>
+    </defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Icon/Arrow" transform="translate(-6.000000, -8.000000)">
+            <mask id="mask-2" fill="white">
+                <use xlink:href="#path-1"></use>
+            </mask>
+            <use id="Icon" fill="#8D909A" fill-rule="nonzero" xlink:href="#path-1"></use>
+        </g>
+    </g>
+</svg>
