@@ -21,6 +21,10 @@ html, body {
 }
 
 /* TYPOGRAPHY */
+
+a:visited{
+  color: none;
+}
 h1{
   font-size: 36px;
   font-weight: 400;
