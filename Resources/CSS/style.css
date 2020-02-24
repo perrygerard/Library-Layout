@@ -24,6 +24,7 @@ html, body {
 
 a:visited{
   color: none;
+  decoration: none;
 }
 h1{
   font-size: 36px;
