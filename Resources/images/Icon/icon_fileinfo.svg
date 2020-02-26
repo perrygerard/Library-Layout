@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="20px" viewBox="0 0 16 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>Icon</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M11,5.32907052e-15 L18,6 L18,18 C18,19.1045695 17.1045695,20 16,20 L4,20 C2.8954305,20 2,19.1045695 2,18 L2,2 C2,0.8954305 2.8954305,5.32907052e-15 4,5.32907052e-15 L11,5.32907052e-15 Z M10.2601518,2 L4,2 L4,18 L16,18 L16,6.91986984 L10.2601518,2 Z M11,9 L11,15 L9,15 L9,9 L11,9 Z M11,6 L11,8 L9,8 L9,6 L11,6 Z" id="path-1"></path>
+    </defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Icon/01.-Major/File-Info" transform="translate(-2.000000, 0.000000)">
+            <mask id="mask-2" fill="white">
+                <use xlink:href="#path-1"></use>
+            </mask>
+            <use id="Icon" fill="#2C2F38" xlink:href="#path-1"></use>
+        </g>
+    </g>
+</svg>
