@@ -20,7 +20,7 @@
             <div class="nav__item nav__item--inactive"> <a href="index.html">Library</a></div>
             <div class="nav__item nav__item--inactive">Collections</div>
             <div class="nav__item nav__item--active">Products</div>
-            <div class="nav__item nav__item--inactive">Admin</div>
+            <div class="nav__item nav__item--inactive"><a href="admin.html">Admin</a></div>
           </div>
         </div>
         <div class="search">
@@ -46,26 +46,27 @@
           </input>
         </div>
       </div>
-      <div class="page-header">
-        <div class="breadcrumbs">
-        </div>
-        <div class="page-id-wrap">
-          <div class="page-name-wrap">
-            <div class="page-name">
-              <h3>Products</h3>
-            </div>
+    </div>
+    <div class="page-container">
+    <div class="page-header">
+      <div class="breadcrumbs">
+      </div>
+      <div class="page-id-wrap">
+        <div class="page-name-wrap">
+          <div class="page-name">
+            <h3>All Products</h3>
           </div>
-          <div class="actions">
-            <div class="btn btn--primary">
-              <div class="icon btn__icon">
-                <img src="Resources/images/Icon/Add.svg">
-              </div>
-              <div class="btn__text">Add Product</div>
+        </div>
+        <div class="actions">
+          <div class="btn btn--primary">
+            <div class="icon btn__icon">
+              <img src="Resources/images/Icon/Add.svg">
             </div>
-            <div class="btn icon__btn btn--secondary">
-              <div class="icon">
-                <img src="Resources/images/Icon/Import_Data.svg">
-              </div>
+            <div class="btn__text">Add Product</div>
+          </div>
+          <div class="btn icon__btn btn--secondary">
+            <div class="icon">
+              <img src="Resources/images/Icon/Import_Data.svg">
             </div>
           </div>
         </div>
@@ -95,99 +96,187 @@
         </input>
       </div>
       <div class="filter-container">
-      <div class="btn-inline ">
+        <div class="btn-inline ">
           <img class="filter-icon" src="Resources/images/Icon/icon_refine.svg">
           <p class="btn_inline-text">Filter</p>
-      </div>
-      <div class="filtered-item">
-        <div class="filter-selected">
-        <p class="filtered-category">Category:</p>
-        <p>All</p>
-      </div>
-        <div class="filter-remove">
-        <img src="Resources/images/Icon/icon_close_small.svg">
-      </div>
-    </div>
-
-    </div>
-  </div>
-    <div class="tool-bar">
-      <div class="checkbox">
-        <input type="checkbox" id="checkbox_1">
-        <label for="checkbox_1">24 items</label>
-      </div>
-      <div class="page-controls">
-        <div class="control">
         </div>
-        <div class="control">
-          <div class="inline-select">
-            <span class="inline-select__text">Display: 100</span>
-            <img class="inline-select__icon--mini" src="Resources/images/Icon/arrow_mini.svg">
+        <div class="filtered-item">
+          <div class="filter-selected">
+            <p class="filtered-category">Category:</p>
+            <p>All</p>
+          </div>
+          <div class="filter-remove">
+            <img src="Resources/images/Icon/icon_close_small.svg">
           </div>
         </div>
-        <div class="control">
-          <div class="inline-select">
-            <span class="inline-select__text">Page: 1</span>
-            <img class="inline-select__icon--mini" src="Resources/images/Icon/arrow_mini.svg">
-          </div>
-        </div>
-        <div class="control">
-        </div>
       </div>
     </div>
-    <div class="table-wrapper">
-      <table class="table">
-        <thead class="table-header">
-          <tr>
-            <th>Primary Image</th>
-            <th>Name</th>
-            <th>ID</th>
-            <th>Category</th>
-            <th>Description  </th>
-            <th>Brand</th>
-            <th>UPC</th>
-            <th>Features</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="table_cell"> <img class="td_img" src="Resources/images/Products/41LqXGkVfRL._AC_.jpg"></td>
-            <td class="table_cell">Grey Bomber Jacket</td>
-            <td class="table_cell">00001</td>
-            <td class="table_cell">Lightweight Jacket</td>
-            <td class="table_cell">Look great and feel comfortable with a custom blend of materials that will fit like a charm. Made from a premium blend of cotton/polyester. Light and soft with a breathable yet durable fabric that can handle normal wear and weather.</td>
-            <td class="table_cell">NASA</td>
-            <td class="table_cell">56660033110</td>
-            <td class="table_cell">Cotton</td>
-          </tr>
-          <tr>
-            <td class="table_cell"> <img class="td_img" src="Resources/images/Products/0188_1165_020_f.jpg"></td>
-            <td class="table_cell">Grey Vintage Hoodie</td>
-            <td class="table_cell">00002</td>
-            <td class="table_cell">Fashion Hoodie</td>
-            <td class="table_cell">Look great and feel comfortable with a custom blend.</td>
-            <td class="table_cell">NASA</td>
-            <td class="table_cell">56660033110</td>
-            <td class="table_cell">Cotton</td>
-          </tr>
-
-          <tr>
-
-            <td class="table_cell"> <a href="product-edit.html"><img class="td_img" src="Resources/images/Products/Vans x NASA Space Voyager Old Skool 2.jpg"></a></td>
-            <td class="table_cell"><a href="product-edit.html">Vans x NASA Space Voyager Old Skool 2</a></td>
-            <td class="table_cell"><a href="product-edit.html">00003</a></td>
-            <td class="table_cell">Fashion Sneakers</td>
-            <td class="table_cell">Look great and feel comfortable with a custom blend of materials that will fit like a charm. Made from a premium blend of cotton/polyester. Light and soft with a breathable yet durable fabric that can handle normal wear and weather.</td>
-            <td class="table_cell">NASA</td>
-            <td class="table_cell">56660033110</td>
-            <td class="table_cell">Cotton</td>
-          </tr>
-
-
-        </tbody>
-      </table>
+  <div class="tool-bar">
+    <div class="checkbox">
+      <input type="checkbox" id="checkbox_1">
+      <label for="checkbox_1">24 items</label>
+    </div>
+    <div class="page-controls">
+      <div class="control">
+      </div>
+      <div class="control">
+        <div class="inline-select">
+          <span class="inline-select__text">Display: 100</span>
+          <img class="inline-select__icon--mini" src="Resources/images/Icon/arrow_mini.svg">
+        </div>
+      </div>
+      <div class="control">
+        <div class="inline-select">
+          <span class="inline-select__text">Page: 1</span>
+          <img class="inline-select__icon--mini" src="Resources/images/Icon/arrow_mini.svg">
+        </div>
+      </div>
+      <div class="control">
+      </div>
     </div>
   </div>
+  <div class="table-wrapper">
+    <table class="table">
+      <thead class="table-header">
+        <tr>
+          <th>Primary Image</th>
+          <th>Name</th>
+          <th>ID</th>
+          <th>Category</th>
+          <th>Description </th>
+          <th>Brand</th>
+          <th>UPC</th>
+          <th>Features</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="table_cell"><img class="td_img" src="Resources/images/Products/41LqXGkVfRL._AC_.jpg">
+          </td>
+          <td class="table_cell">Grey Bomber Jacket</td>
+          <td class="table_cell">00001</td>
+          <td class="table_cell">Lightweight Jacket</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend of materials that will fit like a charm. Made from a premium blend of cotton/polyester. Light and soft with a breathable yet durable fabric that can handle normal wear and weather.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <img class="td_img" src="Resources/images/Products/0188_1165_020_f.jpg"></td>
+          <td class="table_cell">Grey Vintage Hoodie</td>
+          <td class="table_cell">00002</td>
+          <td class="table_cell">Fashion Hoodie</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <a href="product-edit.html"><img class="td_img" src="Resources/images/Products/Vans x NASA Space Voyager Old Skool 2.jpg"></a></td>
+          <td class="table_cell"><a href="product-edit.html">Vans x NASA Space Voyager Old Skool 2</a></td>
+          <td class="table_cell"><a href="product-edit.html">00003</a></td>
+          <td class="table_cell">Fashion Sneakers</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend of materials that will fit like a charm. Made from a premium blend of cotton/polyester. Light and soft with a breathable yet durable fabric that can handle normal wear and weather.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <img class="td_img" src="Resources/images/Products/41LqXGkVfRL._AC_.jpg"></td>
+          <td class="table_cell">Grey Bomber Jacket</td>
+          <td class="table_cell">00001</td>
+          <td class="table_cell">Lightweight Jacket</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend of materials that will fit like a charm. Made from a premium blend of cotton/polyester. Light and soft with a breathable yet durable fabric that can handle normal wear and weather.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <img class="td_img" src="Resources/images/Products/0188_1165_020_f.jpg"></td>
+          <td class="table_cell">Grey Vintage Hoodie</td>
+          <td class="table_cell">00002</td>
+          <td class="table_cell">Fashion Hoodie</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <a href="product-edit.html"><img class="td_img" src="Resources/images/Products/Vans x NASA Space Voyager Old Skool 2.jpg"></a></td>
+          <td class="table_cell"><a href="product-edit.html">Vans x NASA Space Voyager Old Skool 2</a></td>
+          <td class="table_cell"><a href="product-edit.html">00003</a></td>
+          <td class="table_cell">Fashion Sneakers</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend of materials that will fit like a charm. Made from a premium blend of cotton/polyester. Light and soft with a breathable yet durable fabric that can handle normal wear and weather.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <img class="td_img" src="Resources/images/Products/41LqXGkVfRL._AC_.jpg"></td>
+          <td class="table_cell">Grey Bomber Jacket</td>
+          <td class="table_cell">00001</td>
+          <td class="table_cell">Lightweight Jacket</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend of materials that will fit like a charm. Made from a premium blend of cotton/polyester. Light and soft with a breathable yet durable fabric that can handle normal wear and weather.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <img class="td_img" src="Resources/images/Products/0188_1165_020_f.jpg"></td>
+          <td class="table_cell">Grey Vintage Hoodie</td>
+          <td class="table_cell">00002</td>
+          <td class="table_cell">Fashion Hoodie</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <a href="product-edit.html"><img class="td_img" src="Resources/images/Products/Vans x NASA Space Voyager Old Skool 2.jpg"></a></td>
+          <td class="table_cell"><a href="product-edit.html">Vans x NASA Space Voyager Old Skool 2</a></td>
+          <td class="table_cell"><a href="product-edit.html">00003</a></td>
+          <td class="table_cell">Fashion Sneakers</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend of materials that will fit like a charm. Made from a premium blend of cotton/polyester. Light and soft with a breathable yet durable fabric that can handle normal wear and weather.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <img class="td_img" src="Resources/images/Products/41LqXGkVfRL._AC_.jpg"></td>
+          <td class="table_cell">Grey Bomber Jacket</td>
+          <td class="table_cell">00001</td>
+          <td class="table_cell">Lightweight Jacket</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend of materials that will fit like a charm. Made from a premium blend of cotton/polyester. Light and soft with a breathable yet durable fabric that can handle normal wear and weather.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <img class="td_img" src="Resources/images/Products/0188_1165_020_f.jpg"></td>
+          <td class="table_cell">Grey Vintage Hoodie</td>
+          <td class="table_cell">00002</td>
+          <td class="table_cell">Fashion Hoodie</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+        <tr>
+          <td class="table_cell"> <a href="product-edit.html"><img class="td_img" src="Resources/images/Products/Vans x NASA Space Voyager Old Skool 2.jpg"></a></td>
+          <td class="table_cell"><a href="product-edit.html">Vans x NASA Space Voyager Old Skool 2</a></td>
+          <td class="table_cell"><a href="product-edit.html">00003</a></td>
+          <td class="table_cell">Fashion Sneakers</td>
+          <td class="table_cell">Look great and feel comfortable with a custom blend of materials that will fit like a charm. Made from a premium blend of cotton/polyester. Light and soft with a breathable yet durable fabric that can handle normal wear and weather.</td>
+          <td class="table_cell">NASA</td>
+          <td class="table_cell">56660033110</td>
+          <td class="table_cell">Cotton</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+  </div>
+</div>
 </body>
 
 </html>

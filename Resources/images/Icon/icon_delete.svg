@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="20px" viewBox="0 0 20 20" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>Icon/01. Major/Collaborators Copy 6</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M12,0 C12.5522847,0 13,0.44771525 13,1 C13,1.55228475 12.5522847,2 12,2 L12,2 L19,2 C19.5522847,2 20,2.44771525 20,3 C20,3.55228475 19.5522847,4 19,4 L19,4 L17.999,4 L18,18.0049107 C18,19.1067681 17.1054862,20 16.0059397,20 L3.99406028,20 C2.8927712,20 2,19.1073772 2,18.0049107 L2,4 L1,4 C0.487164161,4 0.0644928393,3.61395981 0.00672773133,3.11662113 L4.26325641e-14,3 C4.26325641e-14,2.44771525 0.44771525,2 1,2 L1,2 L8,2 C7.44771525,2 7,1.55228475 7,1 C7,0.44771525 7.44771525,0 8,0 L8,0 Z M16,4.00000026 L4,4 L4,18.0025781 L8.22572857,18.0020049 C11.6831429,18.0012067 16.0049107,18 16.0049107,18 L16.004047,17.5950901 C16.0015974,15.2975287 16.0000003,4.0019696 16,4.00000026 Z" id="path-1"></path>
+    </defs>
+    <g id="V4" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Public-Portal-Settings---Portal-On-Copy-7" transform="translate(-50.000000, -338.000000)">
+            <g id="Icon/01.-Major/Delete" transform="translate(50.000000, 338.000000)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <use id="Mask" fill="#2C2F38" fill-rule="evenodd" xlink:href="#path-1"></use>
+            </g>
+        </g>
+    </g>
+</svg>
