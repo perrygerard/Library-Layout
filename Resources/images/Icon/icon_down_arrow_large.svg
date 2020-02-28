@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="8px" viewBox="0 0 14 8" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>Icon/Arrow Small</title>
+    <desc>Created with Sketch.</desc>
+    <g id="------↳-Icons" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Icons" transform="translate(-705.000000, -196.000000)" fill="#2C2F38">
+            <g id="Icon/02.-Minor/Arrow" transform="translate(712.000000, 199.000000) rotate(-90.000000) translate(-712.000000, -199.000000) translate(702.000000, 189.000000)">
+                <path d="M12.7071068,4.70710678 C13.0976311,4.31658249 13.0976311,3.68341751 12.7071068,3.29289322 C12.3165825,2.90236893 11.6834175,2.90236893 11.2928932,3.29289322 L5.29289322,9.29289322 C4.90236893,9.68341751 4.90236893,10.3165825 5.29289322,10.7071068 L11.2928932,16.7071068 C11.6834175,17.0976311 12.3165825,17.0976311 12.7071068,16.7071068 C13.0976311,16.3165825 13.0976311,15.6834175 12.7071068,15.2928932 L7.41421356,10 L12.7071068,4.70710678 Z" id="Path-9"></path>
+            </g>
+        </g>
+    </g>
+</svg>
