@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="14px" viewBox="0 0 20 14" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>Combined Shape</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Icon/01.-Major/Columns" transform="translate(0.000000, -3.000000)" fill="#2C2F38" fill-rule="nonzero">
+            <path d="M2,17 C0.8954305,17 0,16.1045695 0,15 L0,5 C0,3.8954305 0.8954305,3 2,3 L18,3 C19.1045695,3 20,3.8954305 20,5 L20,15 C20,16.1045695 19.1045695,17 18,17 L2,17 Z M6,5 L2,5 L2,15 L6,15 L6,5 Z M12,5 L8,5 L8,15 L12,15 L12,5 Z M18,5 L14,5 L14,15 L18,15 L18,5 Z" id="Combined-Shape"></path>
+        </g>
+    </g>
+</svg>
