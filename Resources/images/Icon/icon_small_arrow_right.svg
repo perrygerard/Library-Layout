@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="7px" height="10px" viewBox="0 0 7 10" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 59.1 (86144) - https://sketch.com -->
+    <title>Icon</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <path d="M8.05063541,7.71631579 C7.66478417,7.3207055 7.03841806,7.32150283 6.66015263,7.70933544 L6.69183731,7.67684938 C6.30974612,8.06860453 6.30930322,8.70331103 6.703125,9.10709345 L9.796875,12.2790914 C10.1852002,12.6772382 10.8093032,12.6828738 11.203125,12.2790914 L14.296875,9.10709345 C14.6852002,8.70894661 14.6864281,8.064682 14.3081627,7.67684938 L14.3398474,7.70933544 C13.9577562,7.3175803 13.3346579,7.32127754 12.9493646,7.71631579 L10.5,10.2276303 L8.05063541,7.71631579 Z" id="path-1"></path>
+    </defs>
+    <g id="Symbols" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Icon/03.-Mini/Arrow" transform="translate(-7.000000, -5.000000)">
+            <mask id="mask-2" fill="white">
+                <use xlink:href="#path-1"></use>
+            </mask>
+            <use id="Icon" fill="#2C2F38" transform="translate(10.500000, 10.000000) rotate(-90.000000) translate(-10.500000, -10.000000) " xlink:href="#path-1"></use>
+        </g>
+    </g>
+</svg>
